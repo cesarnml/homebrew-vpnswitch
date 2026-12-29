@@ -1,6 +1,6 @@
 cask "vpnswitch" do
-  version "1.1.0"
-  sha256 "04d7e9101830b8770c91127f762d68affc7c5fcb1c3019c614eb98b5a6dabe86"
+  version "1.2.0"
+  sha256 "2291df048a6b0f5ea400882bb4e5c1a3da4f67a39da0dd90d136a42dcfe6500e"
 
   url "https://github.com/cesarnml/vpn-switch/releases/download/v#{version}/VPNSwitch.dmg"
   name "VPNSwitch"
